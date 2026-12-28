@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T06:51:24+08:00",
-  "date": "2026-12-27",
-  "prev_date": "2026-12-26",
+  "generated_at": "2026-12-28T07:43:33+08:00",
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
   "source": "HKTVmall public search API (Algolia) — prices as listed on hktvmall.com; PARKnSHOP / Wellcome prices are HKTVmall's own recorded competitor prices (kaPriceList) with record dates, not scraped from those stores directly.",
   "currency": "HKD",
   "stores": {
@@ -43,7 +43,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 62.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -71,10 +71,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Sam-Hei-Rice-%26-Grocery/s/H8255001/Supermarket/Supermarket/Rice-%26-Cooking-Oil/Rice/Brown-Rice%2C-Glutinous-Rice/Golden-Earth-Brand-Thai-Brown-Rice-2kg/p/H8255001_S_A0051B",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 39.8,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "rice-glutionous",
@@ -109,7 +109,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 19.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -138,7 +138,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 72.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -175,7 +175,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 89.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -212,7 +212,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 105.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -249,7 +249,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 37.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -277,10 +277,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/%E6%B8%AF%E7%94%BA%E7%94%9F%E6%B4%BB%E7%99%BE%E8%B2%A8-Minatocho/s/H9725001/Supermarket/Supermarket/Seasoning/Salt%2C-Sugar%2C-Pepper-%26-Corn-Starch/Sugar/Japanese-Baking-Sugar-Mitsui-Pure-White-Sugar-1kg-Fine-Sugar-For-Cakes-Pastry-Cooking/p/H9725001_S_D025",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 43.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "salt",
@@ -307,7 +307,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 29.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -344,7 +344,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 30.2,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -373,7 +373,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 28.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -410,7 +410,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 36.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -447,7 +447,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 52.4,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -475,10 +475,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Aplex/s/H7229001/Supermarket/Supermarket/Eggs/Eggs/Japan/Japan-HormoneFree-Fresh-Eggs-10pcs-x-1-box/p/H7229001_S_JPFS00033",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 24.8,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "eggs-30",
@@ -505,7 +505,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 48.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -534,7 +534,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 286.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -567,7 +567,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 18.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -604,7 +604,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 18.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -641,7 +641,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 24.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -674,7 +674,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 50.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -702,10 +702,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/THE-MARKET/s/H0888001/Supermarket/Supermarket/Chilled-Frozen-Food/Dairy-Products/Cheese/Italian-Mozzarella-Processed-Sliced-Cheese-Chilled-Random-packings/p/H0888001_S_10012057",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 26.0,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "yogurt",
@@ -739,10 +739,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/THE-FOODIES/s/H1111001/Supermarket/Supermarket/Chilled-Frozen-Food/Dairy-Products/Yoghurt/Sweetened-Yogurt-4pcsChilled/p/H0888001_S_10145168C",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 33.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "bread-white",
@@ -769,7 +769,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 29.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -798,7 +798,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 22.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -826,10 +826,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Savory/s/H7376001/Supermarket/Supermarket/Chilled-Frozen-Food/Dim-Sum-%26-Bao-Dim/3Pcs-Spain-175cm-GR-Part-Baked-Sourdough-Demi-Baguette-3pc-x-95g-285g-pack-Frozen-18C/p/H7376001_S_FB22681S",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 49.0,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "noodles-instant",
@@ -860,7 +860,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 24.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -874,11 +874,11 @@
       "brand": "HIMOKAWA UDON",
       "store": "Pure Source",
       "pack": "200g",
-      "unit_price": 129.5,
+      "unit_price": 109.5,
       "unit_price_unit": "per kg",
       "prices": {
         "hktvmall": {
-          "price": 25.9
+          "price": 21.9
         },
         "parknshop": {
           "price": 26.0,
@@ -886,16 +886,16 @@
         }
       },
       "cheapest": "hktvmall",
-      "saving_vs_dearest": 0.1,
-      "saving_pct": 0.4,
+      "saving_vs_dearest": 4.1,
+      "saving_pct": 15.8,
       "original_price": 50.0,
       "url": "https://www.hktvmall.com/hktv/en/main/Pure-Source/s/H1079001/Supermarket/Supermarket/Noodles-%26-Pasta/Japanese-style-Noodles-%26-Udons/Udon/Dry-Udon-Noodle-Oni-String-River-200g-Thick-Udon/p/H0888001_S_10162122",
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 25.9,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_date": "2026-12-27",
+      "change": -4.0,
+      "change_pct": -15.4
     },
     {
       "id": "noodles-ramen",
@@ -929,10 +929,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/YOU-and-ME-Shop/s/S2232001/Supermarket/Supermarket/Noodles-%26-Pasta/Japanese-style-Noodles-%26-Udons/Ramen/%E4%B8%80%E8%98%ADHakata-Thin-Straight-noodles-with-special-red-spicy-5pcs22893Parallel-Import-BB25-June-2027/p/S2232001_S_ICN20936",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 125.0,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "noodles-rice-vermicelli",
@@ -967,7 +967,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 41.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1000,7 +1000,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 14.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1037,7 +1037,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 10.4,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1065,10 +1065,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/PET-PET-HOME/s/H9502001/Pets/Pets/For-Cat/Cat-Food/Canned-Cat-Food/All-Ages-Cat-Food/Jelly-Skipjack-Tuna-White-with-Corn-Canned-for-Cat-80g-DD56/p/H9502001_S_DailyDelight-Jelly_Cat_80g_DD56",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 13.0,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "canned-luncheon",
@@ -1103,7 +1103,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 29.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1140,7 +1140,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 21.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1176,10 +1176,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Well-Synergy/s/H1016001/Supermarket/Supermarket/Canned%2C-Dried-Seafood-%26-Tonics/Canned-Soup/Sweet-Corn-Cream-Style-x-3/p/H0888001_S_10005519B",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 21.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "ketchup",
@@ -1214,7 +1214,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 39.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1251,7 +1251,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 16.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1279,10 +1279,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Live-to-Life-Healthy-Food/s/H6610003/Supermarket/Supermarket/Breakfast-%26-Jam/Jam-%26-Spread/Peanut-Butter/Peanut-Butter-Spread-Simply-Crunchy-16oz-454gParallel-Import/p/H6610003_S_iH-PeanutBC-00607",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 59.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "jam",
@@ -1312,10 +1312,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/SAM-LUNG-Store/s/H8074001/Supermarket/Supermarket/Snacks-%26-Desserts/Candy/Marshmallow/Japan-Strawberry-Jam-Marshmallow-80g-Use-by-2027910/p/H8074001_S_JP0139",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 15.5,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "honey",
@@ -1342,7 +1342,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 146.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1378,10 +1378,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/KraftHeinz-Official-Flagship-Store/s/H1112002/Supermarket/Supermarket/Seasoning/Seasoning/Vingar/Distilled-White-Vinegar/p/H0888001_S_10020126",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 21.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "drink-cola",
@@ -1393,11 +1393,11 @@
       "brand": "可口可樂",
       "store": "Swire Coca-Cola Official Flagship Store",
       "pack": "330ml x 8 x 3",
-      "unit_price": 10.09,
+      "unit_price": 11.87,
       "unit_price_unit": "per L",
       "prices": {
         "hktvmall": {
-          "price": 79.9
+          "price": 94.0
         },
         "parknshop": {
           "price": 80.0,
@@ -1408,118 +1408,122 @@
           "record_date": "23/12/2026"
         }
       },
-      "cheapest": "hktvmall",
-      "saving_vs_dearest": 0.1,
-      "saving_pct": 0.1,
+      "cheapest": "parknshop",
+      "saving_vs_dearest": 14.0,
+      "saving_pct": 14.9,
       "original_price": 164.4,
       "url": "https://www.hktvmall.com/hktv/en/main/Coca-Cola-Official-Store/s/H1108001/Supermarket/Supermarket/Beverages/Soft-Drinks/Full-Case-CocaCola-x8-x3-Random-delivery-of-old-and-new-packings/p/H0888001_S_P10021200",
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 79.9,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_date": "2026-12-27",
+      "change": 14.1,
+      "change_pct": 17.6
     },
     {
       "id": "drink-oj",
       "name_zh": "橙汁 1公升",
       "name_en": "Orange Juice 1L",
-      "product_name_zh": "100%橙汁飲品 1公升 x 2 (新舊包裝隨機發送)",
-      "product_name_en": "100% Orange Juice 1L x 2 (Random delivery of old and new packings)",
+      "product_name_zh": "橙汁飲品 1公升",
+      "product_name_en": "Orange Juice 1L",
       "category": "drinks",
       "brand": "Mr. Juicy",
       "store": "Watsons Water",
-      "pack": "1L x 2",
-      "unit_price": 19.95,
+      "pack": "1L",
+      "unit_price": 22.9,
       "unit_price_unit": "per L",
       "prices": {
         "hktvmall": {
-          "price": 39.9
+          "price": 22.9
         },
         "parknshop": {
-          "price": 40.0,
-          "record_date": "23/12/2026"
-        },
-        "wellcome": {
-          "price": 48.0,
+          "price": 23.0,
           "record_date": "23/12/2026"
         }
       },
       "cheapest": "hktvmall",
-      "saving_vs_dearest": 8.1,
-      "saving_pct": 16.9,
-      "original_price": 55.0,
-      "url": "https://www.hktvmall.com/hktv/en/main/Watsons-Water/s/H1017002/Supermarket/Supermarket/Beverages/Juices/Paper-packed-Juices/100-Orange-Juice-1L-x-2-Random-delivery-of-old-and-new-packings/p/H0888001_S_10147105A",
-      "has_3_stores": true,
+      "saving_vs_dearest": 0.1,
+      "saving_pct": 0.4,
+      "original_price": 30.0,
+      "url": "https://www.hktvmall.com/hktv/en/main/Watsons-Water/s/H1017002/Supermarket/Supermarket/Beverages/Juices/Bottled-Juices/Orange-Juice-1L-/p/H0888001_S_10157401",
+      "has_3_stores": false,
       "in_stock": true,
-      "prev_price": 39.9,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_price": null,
+      "prev_date": "2026-12-27",
+      "change": null,
+      "change_pct": null
     },
     {
       "id": "drink-tea-green",
       "name_zh": "綠茶",
       "name_en": "Green Tea Drink",
-      "product_name_zh": "維他氣泡蘋果綠茶飲品 310毫升 6罐裝",
-      "product_name_en": "Vita Sparkling Apple Green Tea Drink 310ML 6 CAN",
+      "product_name_zh": "維他 蘋果綠茶飲品(紙包裝) 12x250亳升",
+      "product_name_en": "Vita Apple Green Tea Drink 12x250ml",
       "category": "drinks",
       "brand": "Vita",
-      "store": "VITASOY / VITA",
-      "pack": "310ml x 6can",
-      "unit_price": 9.68,
+      "store": "Tenth Online Store",
+      "pack": "12x250ml",
+      "unit_price": 8.67,
       "unit_price_unit": "per L",
       "prices": {
         "hktvmall": {
-          "price": 18.0
+          "price": 26.0
+        },
+        "parknshop": {
+          "price": 28.0,
+          "record_date": "24/12/2026"
         },
         "wellcome": {
-          "price": 20.0,
-          "record_date": "23/12/2026"
+          "price": 26.0,
+          "record_date": "24/12/2026"
         }
       },
       "cheapest": "hktvmall",
       "saving_vs_dearest": 2.0,
-      "saving_pct": 10.0,
-      "original_price": 38.0,
-      "url": "https://www.hktvmall.com/hktv/en/main/VITASOY/s/H1077001/Supermarket/Supermarket/Beverages/Soft-Drinks/Vita-Sparkling-Apple-Green-Tea-Drink-310ML-6-CAN/p/H0888001_S_10157716",
-      "has_3_stores": false,
+      "saving_pct": 7.1,
+      "original_price": 48.0,
+      "url": "https://www.hktvmall.com/hktv/en/main/Tenth-Online-Store/s/H1272001/Supermarket/Supermarket/Beverages/Tea-Drinks/Paper-packed-Tea/Vita-Apple-Green-Tea-Drink-12x250ml/p/H8260001_S_50003315",
+      "has_3_stores": true,
       "in_stock": true,
-      "prev_price": 18.0,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_price": null,
+      "prev_date": "2026-12-27",
+      "change": null,
+      "change_pct": null
     },
     {
       "id": "drink-tea-bags",
       "name_zh": "茶包 25包",
       "name_en": "Tea Bags 25s",
-      "product_name_zh": "藪北德用綠茶包",
-      "product_name_en": "Yabukita Blend Green Tea Bag",
+      "product_name_zh": "特級西冷紅茶",
+      "product_name_en": "Premium Ceylon Tea Bag",
       "category": "drinks",
-      "brand": "Harada",
-      "store": "Gui Tea",
-      "pack": "50 pcs x 1.8g",
-      "unit_price": 24000.0,
+      "brand": "Dai Pai Dong",
+      "store": "THE MARKET",
+      "pack": "2.5g x 100",
+      "unit_price": 179.6,
       "unit_price_unit": "per kg",
       "prices": {
         "hktvmall": {
-          "price": 48.0
+          "price": 44.9
+        },
+        "parknshop": {
+          "price": 45.9,
+          "record_date": "23/12/2026"
         },
         "wellcome": {
-          "price": 48.0,
-          "record_date": "24/12/2026"
+          "price": 45.0,
+          "record_date": "23/12/2026"
         }
       },
       "cheapest": "hktvmall",
-      "saving_vs_dearest": 0.0,
-      "saving_pct": 0.0,
-      "original_price": 56.9,
-      "url": "https://www.hktvmall.com/hktv/en/main/Gui-Tea/s/H0550001/Supermarket/Supermarket/Beverages/Tea-Bags-Leaves/Japanese-Tea/Yabukita-Blend-Green-Tea-Bag/p/H0550001_S_HT001",
-      "has_3_stores": false,
+      "saving_vs_dearest": 1.0,
+      "saving_pct": 2.2,
+      "original_price": 57.9,
+      "url": "https://www.hktvmall.com/hktv/en/main/THE-MARKET/s/H0888001/Supermarket/Supermarket/Beverages/Tea-Bags-Leaves/Black-Tea/Premium-Ceylon-Tea-Bag/p/H0888001_S_10015374",
+      "has_3_stores": true,
       "in_stock": true,
       "prev_price": null,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": null,
       "change_pct": null
     },
@@ -1556,7 +1560,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 51.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1593,7 +1597,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 81.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1607,11 +1611,11 @@
       "brand": "AQUARIUS",
       "store": "Swire Coca-Cola Official Flagship Store",
       "pack": "500ml x 4",
-      "unit_price": 14.0,
+      "unit_price": 15.0,
       "unit_price_unit": "per L",
       "prices": {
         "hktvmall": {
-          "price": 28.0
+          "price": 30.0
         },
         "parknshop": {
           "price": 34.0,
@@ -1623,16 +1627,16 @@
         }
       },
       "cheapest": "hktvmall",
-      "saving_vs_dearest": 6.0,
-      "saving_pct": 17.6,
+      "saving_vs_dearest": 4.0,
+      "saving_pct": 11.8,
       "original_price": 39.6,
       "url": "https://www.hktvmall.com/hktv/en/main/Coca-Cola-Official-Store/s/H1108001/Supermarket/Supermarket/Beverages/Energy-Drinks/Zero-Sports-Drink-Bottle/p/H0888001_S_10003486A",
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 28.0,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_date": "2026-12-27",
+      "change": 2.0,
+      "change_pct": 7.1
     },
     {
       "id": "drink-soy",
@@ -1659,7 +1663,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 12.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1696,7 +1700,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 11.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1733,7 +1737,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 25.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1770,7 +1774,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 19.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1807,7 +1811,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 45.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1843,10 +1847,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/CJ-Frozen-Product-Store/s/H1073002/Supermarket/Supermarket/Chilled-Frozen-Food/Dumpling-and-Wonton/Bibigo-Vegetable-Pork-Dumpling-Frozen18C/p/H0888001_S_10012011",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 16.8,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "frozen-pizza",
@@ -1872,10 +1876,10 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Morigenya/s/B0466002/Supermarket/Supermarket/Chilled-Frozen-Food/Frozen-Snacks/MARINO-Japan-Snow-White-Honey-Pizza-180g-10g-Honey-%E6%97%A5%E6%9C%AC%E7%9B%B4%E9%80%81-Frozen18C/p/B0466002_S_KA-396",
       "has_3_stores": false,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 55.0,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "house-toilet-paper",
@@ -1906,7 +1910,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 68.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1943,7 +1947,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 70.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -1976,7 +1980,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 69.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -2013,7 +2017,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 22.9,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -2050,7 +2054,7 @@
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": 28.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -2079,7 +2083,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 33.8,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -2108,7 +2112,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 138.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     },
@@ -2116,14 +2120,14 @@
       "id": "care-shower-gel",
       "name_zh": "沐浴露",
       "name_en": "Shower Gel",
-      "product_name_zh": "[優惠套裝] proskin 深層滋潤沐浴乳霜(白茶花與溫泉礦物) 950g 2支 + 經典松木殺菌潔手液150g | 沐浴露 沖涼液 (新舊包裝隨機發送)",
-      "product_name_en": "[Twin pack] proskin Moisturising Body Wash (White Camellia and Onsen minerals)+Handwash(Random Deliv",
+      "product_name_zh": "[優惠孖裝] 滴露Proskin深層滋潤親膚沐浴乳霜潤澤蜜糖 950ml + 經典松木殺菌潔手液150g",
+      "product_name_en": "[Twin Pack] Dettol Proskin Honey Glow Shower Cream 950g + Handwash (Pine) 150g",
       "category": "personal-care",
       "brand": "Dettol",
       "store": "Dettol Store Official",
-      "pack": "950 ml x 2",
+      "pack": "950g x 2",
       "unit_price": 46.79,
-      "unit_price_unit": "per L",
+      "unit_price_unit": "per kg",
       "prices": {
         "hktvmall": {
           "price": 88.9
@@ -2141,11 +2145,11 @@
       "saving_vs_dearest": 0.1,
       "saving_pct": 0.1,
       "original_price": 105.9,
-      "url": "https://www.hktvmall.com/hktv/en/main/Dettol/s/H1010002/Personal-Care-%26-Health/Personal-Care-%26-Health/Personal-Care/Body-Care/Body-Wash/Twin-pack-proskin-Moisturising-Body-Wash-White-Camellia-and-Onsen-mineralsHandwashRandom-Deliv/p/H0888001_S_10147334",
+      "url": "https://www.hktvmall.com/hktv/en/main/Dettol/s/H1010002/Personal-Care-%26-Health/Personal-Care-%26-Health/Personal-Care/Body-Care/Body-Wash/Twin-Pack-Dettol-Proskin-Honey-Glow-Shower-Cream-950g-Handwash-Pine-150g/p/H0888001_S_10015950",
       "has_3_stores": true,
       "in_stock": true,
       "prev_price": null,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": null,
       "change_pct": null
     },
@@ -2181,17 +2185,17 @@
       "url": "https://www.hktvmall.com/hktv/en/main/Colgate-%28Hong-Kong%29/s/H1022001/Personal-Care-%26-Health/Personal-Care-%26-Health/Personal-Care/Dental-Care/Toothpaste/Gum-Health-Toothpaste/Twin-Packs-Miracle-Repair-Gum-Repair-Toothpaste-Jasmine/p/H0888001_S_10138088A",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": null,
-      "prev_date": "2026-12-26",
-      "change": null,
-      "change_pct": null
+      "prev_price": 98.9,
+      "prev_date": "2026-12-27",
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "id": "care-hand-wash",
       "name_zh": "洗手液",
       "name_en": "Hand Wash",
-      "product_name_zh": "滴露敏感肌膚潔手液500g 3支優惠裝 (新舊包裝隨機發送) #洗手液 #殺菌 #消毒",
-      "product_name_en": "[3 Packs Combo] Dettol Anti-Bacterial pH- Balanced Hand Wash (Sensitive) 500g (Randomly Delivery)",
+      "product_name_zh": "滴露經典松木潔手液500克3支優惠裝 #洗手液 #殺菌 #消毒",
+      "product_name_en": "[3 Packs Combo] Dettol Anti-Bacterial pH- Balanced  Hand Wash (Original) 500g",
       "category": "personal-care",
       "brand": "Dettol",
       "store": "Dettol Store Official",
@@ -2214,14 +2218,14 @@
       "cheapest": "hktvmall",
       "saving_vs_dearest": 4.0,
       "saving_pct": 5.7,
-      "original_price": 95.9,
-      "url": "https://www.hktvmall.com/hktv/en/main/Dettol/s/H1010002/Personal-Care-%26-Health/Personal-Care-%26-Health/Personal-Care/Hand-Care/Hand-Wash/3-Packs-Combo-Dettol-AntiBacterial-pH-Balanced-Hand-Wash-Sensitive-500g-Randomly-Delivery/p/H0888001_S_10014504",
+      "original_price": 89.9,
+      "url": "https://www.hktvmall.com/hktv/en/main/Dettol/s/H1010002/Personal-Care-%26-Health/Personal-Care-%26-Health/Personal-Care/Hand-Care/Hand-Wash/3-Packs-Combo-Dettol-AntiBacterial-pH-Balanced-Hand-Wash-Original-500g/p/H0888001_S_10014503",
       "has_3_stores": true,
       "in_stock": true,
-      "prev_price": 65.9,
-      "prev_date": "2026-12-26",
-      "change": 0.0,
-      "change_pct": 0.0
+      "prev_price": null,
+      "prev_date": "2026-12-27",
+      "change": null,
+      "change_pct": null
     },
     {
       "id": "care-wet-wipes",
@@ -2252,7 +2256,7 @@
       "has_3_stores": false,
       "in_stock": true,
       "prev_price": 68.0,
-      "prev_date": "2026-12-26",
+      "prev_date": "2026-12-27",
       "change": 0.0,
       "change_pct": 0.0
     }
@@ -2260,7 +2264,7 @@
   "missed": [],
   "stats": {
     "tracked": 66,
-    "with_3_stores": 36,
+    "with_3_stores": 37,
     "with_unit_price": 50,
     "missed_count": 0
   }
